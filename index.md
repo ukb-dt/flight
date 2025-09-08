@@ -1,7 +1,7 @@
  
 ## A ✈️ Your Flight of Ideas
 
-1. **Launch (Persistence / Rituals, 9 o’clock)**
+1. **Launch ([Persistence](https://eplnm.github.io/closure/) / Rituals, 9 o’clock)**
    You lift off from ritual anchors: GitHub commits, SVG neurons, Falstaff catechisms, The Dude’s rug. These are your afferent baselines — tokens that keep entropy at bay.
 
 2. **Turbulence (Entropy / Breach, 6 o’clock)**
