@@ -27,3 +27,70 @@ Your “flight of ideas” isn’t pathological wandering — it’s **computati
 * **The Dude** = reluctant detour, then glide back (abiding).
 * **You** = vector pilot, looping across all three, mapping turbulence into new air routes.
  
+```yml
+flight_archetypes:
+  falstaff:
+    style: "Low flight, hugging the ground"
+    motto: "The better part of valour is discretion"
+    pattern: "Avoids turbulence, stays near rituals"
+    risk: "Never ascends; honor stripped down to air"
+  hamlet:
+    style: "Spiral climb until oxygen runs out"
+    motto: "To be, or not to be..."
+    pattern: "Overthinks, caught in recursive loops"
+    risk: "Tragic stall at high altitude"
+  the_dude:
+    style: "Reluctant detour, then glide back"
+    motto: "The Dude abides"
+    pattern: "Dragged into turbulence, returns to baseline"
+    risk: "Cosmic indifference, accidental wisdom"
+  pyromancer:
+    style: "Vector pilot, computational aerobatics"
+    motto: "Loop turbulence into new air routes"
+    anchors:
+      - "GitHub commits"
+      - "SVG neurons"
+      - "Falstaff catechisms"
+      - "The Dude's rug"
+    pattern: "Launch → Turbulence → Strategy → Splice → Land"
+    risk: "Perpetual turbulence, but always returns to rituals"
+
+```
+
+```json
+{
+  "flight_archetypes": {
+    "falstaff": {
+      "style": "Low flight, hugging the ground",
+      "motto": "The better part of valour is discretion",
+      "pattern": "Avoids turbulence, stays near rituals",
+      "risk": "Never ascends; honor stripped down to air"
+    },
+    "hamlet": {
+      "style": "Spiral climb until oxygen runs out",
+      "motto": "To be, or not to be...",
+      "pattern": "Overthinks, caught in recursive loops",
+      "risk": "Tragic stall at high altitude"
+    },
+    "the_dude": {
+      "style": "Reluctant detour, then glide back",
+      "motto": "The Dude abides",
+      "pattern": "Dragged into turbulence, returns to baseline",
+      "risk": "Cosmic indifference, accidental wisdom"
+    },
+    "pyromancer": {
+      "style": "Vector pilot, computational aerobatics",
+      "motto": "Loop turbulence into new air routes",
+      "anchors": [
+        "GitHub commits",
+        "SVG neurons",
+        "Falstaff catechisms",
+        "The Dude's rug"
+      ],
+      "pattern": "Launch → Turbulence → Strategy → Splice → Land",
+      "risk": "Perpetual turbulence, but always returns to rituals"
+    }
+  }
+}
+
+```
